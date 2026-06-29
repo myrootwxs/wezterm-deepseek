@@ -1,5 +1,7 @@
 # wezterm-deepseek
 
+[English](./README.md) | [简体中文](./README_zh.md)
+
 A small [WezTerm plugin](https://wezterm.org/config/plugins.html) that shows your DeepSeek account balance in the right status bar.
 
 ## Requirements
